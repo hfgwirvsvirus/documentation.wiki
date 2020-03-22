@@ -65,3 +65,11 @@ Returns a JSON object with checkinId and current threat level for specified user
 	"userID"	  : int
 }
 ```
+
+Return sample:
+```javascript
+{
+    "checkinId": "213d84b4-95b6-473d-b064-3a13b740bee6",
+    "threatLevel": 3
+}
+```
