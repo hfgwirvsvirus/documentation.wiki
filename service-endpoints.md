@@ -4,10 +4,12 @@
 * URL: https://nq7whr1lw7.execute-api.eu-central-1.amazonaws.com/dev/checkin
 
 ## Basic structure
+```javascript
 {
 	"checkinType" : "wifi", //wifi, bt, code, gps
         //futher attributes according to checkin type, see below
 }
+```
 
 ## Wifi Checkin
 
