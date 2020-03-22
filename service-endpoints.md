@@ -53,6 +53,8 @@
 
 ## Barcode checkin
 
+Returns a JSON object with checkinId and current threat level for specified user ID 
+
 ```javascript
 //Code Checkin
 {
