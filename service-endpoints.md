@@ -7,6 +7,7 @@
 ```javascript
 {
 	"checkinType" : "wifi", //wifi, bt, code, gps
+	"userID       : int
         //futher attributes according to checkin type, see below
 }
 ```
@@ -19,6 +20,7 @@
 	"checkinType" : "wifi"
 	"timestamp"   : timestamp
 	"bssids"	  : Object[] // { bssid: String, rssi: float }
+	"userID"	  : int
 }
 ```
 
@@ -30,6 +32,7 @@
 	"checkinType" : "bt"
 	"timestamp"   : timestamp
 	"peers"	      : Object[] // { uuid: String, rssi: float }
+	"userID"	  : int
 }
 ```
 
@@ -43,7 +46,8 @@
 	"lat"		  : coord,
 	"precision"   : radius/float,
 	"timestamp"	  : timestamp
-	"hasGPS"	  : bool
+	"hasGPS"	  : bool	
+"userID"	  : int
 }
 ```
 
